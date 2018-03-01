@@ -1,1 +1,0 @@
-[Kick-off meeting notes](kickoff-meeting)
