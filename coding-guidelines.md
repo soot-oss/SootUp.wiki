@@ -9,7 +9,7 @@ Es gibt für alle gängigen IDEs das Feature, die Checkstylekonfiguration zu imp
 Preferences -> Editor -> Code Style -> Java -> 'Zahnrad neben Scheme' -> Import Scheme -> CheckStyle Configuration  
  
 ### Eclipse 
-Preferences -> Checkstyle -> Import (Kann das mal jemand mit Eclipse bestätigen?) 
+Preferences -> Checkstyle -> Global Check Configurations -> Google Checks (Built-In Configuration) -> Set as Default 
  
 # AutoDoc 
 Es könnte unter Umständen auch hilfreich sein, ein Tool zu automatischen Generierung von JDoc heranzuziehen. Hierfür bietet sich eventuell [JAutoDoc](https://sourceforge.net/projects/jautodoc/files/) für Eclipse an.
