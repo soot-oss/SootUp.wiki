@@ -21,9 +21,13 @@ Einfach das checkstyle file in den Optionen registrieren und dann im zugehörige
 
 #### Checksyle support
 Für Eclipse habe ich dieses [Plugin](https://checkstyle.github.io/eclipse-cs/#!/) gefungen. Es scheint mir noch etwas hilfreicher als das für IntelliJ IDEA
+Dann:
+Preferences -> Checkstyle -> Global Check Configurations -> Google Checks (Built-In Configuration) -> Set as Default 
 
 #### Auto-formatter einrichten
-Preferences -> Checkstyle -> Global Check Configurations -> Google Checks (Built-In Configuration) -> Set as Default 
+Preferences -> Java -> Code Style -> Formatter
+Dann diesen Style importieren:
+https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml
 
 # AutoDoc 
 Es könnte unter Umständen auch hilfreich sein, ein Tool zu automatischen Generierung von JDoc heranzuziehen. Hierfür bietet sich eventuell [JAutoDoc](https://sourceforge.net/projects/jautodoc/files/) für Eclipse an.
