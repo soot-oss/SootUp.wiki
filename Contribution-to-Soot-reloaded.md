@@ -6,7 +6,7 @@ Currently, Soot-reloaded follows the [git-flow branching model](http://nvie.com/
 
 To fix a problem in Soot-reloaded or to contribute to Soot-reloaded you can fork the Soot-reloaded project on GitHub. This will generate a personal cloned repository for you to work on. To reincorporate your changes into Soot-reloaded after they have been completed and tested, just send us a [pull request](https://help.github.com/articles/using-pull-requests). This will allow us to review your changes and merge them into the develop branch.
 
-Pull requests will have to conform to our coding style guidelines which are _as close as possible_* to the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html). Our build server will reject pull requests that do not comply with our guidelines.
+Pull requests will have to conform to our coding style guidelines which are as close as possible to the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html). Our build server will reject pull requests that do not comply with our guidelines.
 
 Tutorials on how to apply automatic formatting and style enhancements can be found here:
 * [Eclipse](https://github.com/secure-software-engineering/soot-reloaded/wiki/Formatting-for-Eclipse)
@@ -17,5 +17,3 @@ By default, Maven will not fail but only report violations to our guidelines. Ho
 To disable the style checks completely (e.g., to improve build performance) use Maven's `-Dcheckstyle.skip` argument.
 
 **Make sure that `mvn test -Dcheckstyle.failOnViolation=true` terminates successfully before setting up a pull request or committing to the repository directly!**
-
----
