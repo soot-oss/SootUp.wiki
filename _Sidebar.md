@@ -6,4 +6,5 @@
 * **Coding Conventions**
   * [Formatting for Eclipse](https://github.com/secure-software-engineering/soot-reloaded/wiki/Formatting-for-Eclipse)
   * [Formatting for IntelliJ](https://github.com/secure-software-engineering/soot-reloaded/wiki/Formatting-for-IntelliJ)
+ * [Contribution to Soot-reloaded](https://github.com/secure-software-engineering/soot-reloaded/wiki/contribution-to-soot-reloaded)
 * [Kickoff meeting](https://github.com/secure-software-engineering/soot-reloaded/wiki/kickoff-meeting)
