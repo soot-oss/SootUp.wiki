@@ -5,7 +5,6 @@ Currently, Soot follows the [git-flow branching model](http://nvie.com/posts/a-s
 For new features and fixes, please create a new branch with a corresponding prefix (e.g., `fix/someFixBranch, feature/someFeatureBranch`.
 
 ## Pull Request  
-> Note: If you already have a fork of Soot and need to merge our formatting changes, [this](https://github.com/secure-software-engineering/soot-reloaded/wiki/Merging-changes-after-introduction-of-formatting-guidelines) might help.
 
 To fix a problem in Soot or to contribute to Soot you can fork the Soot project on GitHub. This will generate a personal cloned repository for you to work on. To reincorporate your changes into Soot after they have been completed and tested, just send us a [pull request](https://help.github.com/articles/using-pull-requests). This will allow us to review your changes and merge them into the develop branch.
 
