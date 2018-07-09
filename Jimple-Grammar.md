@@ -11,6 +11,7 @@ Type
 |   |---FloatType
 |   |---DoubleType
 |---RefLikeType
+|   |---AnySubType
 |   |---ArrayType
 |   |---RefType
 |   |---NullType
