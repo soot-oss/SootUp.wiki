@@ -32,3 +32,21 @@ Constant
 |---NullConstant
 |---MethodHandle
 ```
+```
+Expr
+|---BinopExpr
+|---CastExpr
+|---InstanceOfExpr
+|---InvokeExpr
+|   |---InstanceInvokeEpxr
+|   |    |--- SpecialInvokeExpr
+|   |    |--- InterfaceInvokeExpr
+|   |    |--- VirtualInvokeExpr
+|   |---StaticInvokeEpxr
+|   |---DynamicInvokeEpxr
+|---NewExpr
+|---NewArrayExpr
+|---NewMultiArrayExpr
+|---UnopExpr
+|   |---LengthExpr
+|   |---NegExpr
