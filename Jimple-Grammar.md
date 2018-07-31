@@ -17,7 +17,7 @@ Type
 |   |---NullType
 |---VoidType
 |---UnknownType
-
+```
 ```
 Constant
 |---NumericConstant
