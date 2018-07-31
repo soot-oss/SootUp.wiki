@@ -19,3 +19,16 @@ Type
 |---UnknownType
 
 ```
+Constant
+|---NumericConstant
+|   |--- ArithmeticConstant
+|   |    |--- IntConstant
+|   |    |--- LongConstant
+|   |--- RealConstant
+|   |    |--- DoubleConstant
+|   |    |--- FloatConstant
+|---StringConstant
+|---ClassConstant
+|---NullConstant
+|---MethodHandle
+
