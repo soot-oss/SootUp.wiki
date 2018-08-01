@@ -80,19 +80,20 @@ Stmt
 |---IfStmt
 |---GotoStmt
 |---InvokeStmt
-|---BreakPointStmt
 |---ReturnStmt
 |---ReturnVoidStmt
 |---ThrowStmt
 |---NopStmt
-|---RetStmt
 |---DefinitionStmt
 |   |---AssignStmt
 |   |---IdentityStmt
+|---SwitchStmt 
+|   |---LookupSwitchStmt (java bytecode)
+|   |---TableSwitchStmt (java bytecode)
+|---RetStmt (java bytecode)
 |---MonitorStmt
-|   |---EnterMonitorStmt
-|   |---ExitMonitorStmt
-|---SwitchStmt
-|   |---LookupSwitchStmt
-|   |---TableSwitchStmt
+|   |---EnterMonitorStmt (java bytecode)
+|   |---ExitMonitorStmt (java bytecode)
+|---BreakPointStmt (java bytecode)
+
 
