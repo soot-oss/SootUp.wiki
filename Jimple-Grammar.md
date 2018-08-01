@@ -39,12 +39,13 @@ Expr
 |   |    |--- CmpExpr
 |   |    |--- CmpgExpr
 |   |    |--- CmplExpr
-|   |    |--- GeExpr
-|   |    |--- GtExpr
-|   |    |--- LeExpr
-|   |    |--- LtExpr
-|   |    |--- EqExpr
-|   |    |--- NeExpr
+|   |    |--- ConditionExpr
+|   |    |    |--- GeExpr
+|   |    |    |--- GtExpr
+|   |    |    |--- LeExpr
+|   |    |    |--- LtExpr
+|   |    |    |--- EqExpr
+|   |    |    |--- NeExpr
 |   |---FloatBinopExpr
 |   |    |--- AddExpr
 |   |    |--- SubExpr
