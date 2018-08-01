@@ -85,6 +85,7 @@ Stmt
 |---ReturnVoidStmt
 |---ThrowStmt
 |---NopStmt
+|---RetStmt
 |---DefinitionStmt
 |   |---AssignStmt
 |   |---IdentityStmt
