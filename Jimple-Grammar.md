@@ -35,6 +35,29 @@ Constant
 ```
 Expr
 |---BinopExpr
+|   |---IntBinopExpr
+|   |    |--- CmpExpr
+|   |    |--- CmpgExpr
+|   |    |--- CmplExpr
+|   |    |--- GeExpr
+|   |    |--- GtExpr
+|   |    |--- LeExpr
+|   |    |--- LtExpr
+|   |    |--- EqExpr
+|   |    |--- NeExpr
+|   |---FloatBinopExpr
+|   |    |--- AddExpr
+|   |    |--- SubExpr
+|   |    |--- DivExpr
+|   |    |--- MulExpr
+|   |    |--- RemExpr
+|   |---LongBinopExpr
+|   |    |--- AndExpr
+|   |    |--- OrExpr
+|   |    |--- ShlExpr
+|   |    |--- ShrExpr
+|   |    |--- UshrExpr
+|   |    |--- XorExpr
 |---CastExpr
 |---InstanceOfExpr
 |---InvokeExpr
