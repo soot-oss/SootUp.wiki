@@ -95,5 +95,19 @@ Stmt
 |   |---EnterMonitorStmt (java bytecode)
 |   |---ExitMonitorStmt (java bytecode)
 |---BreakPointStmt (java bytecode)
+```
+```
+Ref
+|---ConcreteRef
+|   |--- ArrayRef
+|   |--- FieldRef
+|   |    |--- StaticFieldRef
+|   |    |--- InstanceFieldRef
+|---IdentityRef
+|   |--- ParameterRef
+|   |--- ThisRef
+|   |--- CaughtExceptionRef
+```
+
 
 
