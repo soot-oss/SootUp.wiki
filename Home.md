@@ -1,4 +1,6 @@
-The **FutureSoot** project consists of three parts, as shown in the following figure.
+The purpose of the FutureSoot project is to make [Soot](https://github.com/Sable/soot) future-proof. The focus of this project lies on restructuring Soot away from a framework that makes heavy use of singletons, towards a lighter library that can easily be included in other projects. To speed up the execution time, an additional important aspect is the parallelization of the execution of analysis algorithms.
+
+FutureSoot will consists of three parts, as shown in the following figure.
 
 [[/images/project-architecture/project-architecture-overview.svg|Project architecture overview]]
 
