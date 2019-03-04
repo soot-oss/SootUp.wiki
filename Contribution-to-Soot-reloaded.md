@@ -12,11 +12,9 @@ To fix a problem in Soot or to contribute to Soot you can fork the Soot project 
 
 Pull requests will have to conform to [Google's Java Style Guide](https://google.github.io/styleguide/javaguide.html). Our build server will reject pull requests that do not comply with our guidelines.
 
-Tutorials on how to apply automatic formatting and style enhancements can be found here:
-* [Eclipse](https://github.com/secure-software-engineering/soot-reloaded/wiki/Formatting-for-Eclipse)
-* [IntelliJ Idea](https://github.com/secure-software-engineering/soot-reloaded/wiki/Formatting-for-IntelliJ)
+A tutorial on how to apply automatic formatting and style enhancements can be found [here](https://github.com/secure-software-engineering/soot-reloaded/wiki/Formatting).
 
-Compliance with our guidelines is ensured by the Maven Checkstyle plugin. One can run the checks by invoking `mvn checkstyle:check`. Also, the check is bound to the Maven's `verify` phase. 
+Compliance with our guidelines is ensured by the Maven Checkstyle plugin. One can run the checks by invoking `mvn com.coveo:fmt-maven-plugin:check`.
 Our build server will reject pull requests with existing violations. 
 
 ### License header
