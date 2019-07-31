@@ -119,4 +119,5 @@ Soot currently aims to support Java 6 to Java 10. To ensure compatibility, the t
 - Condition operators: `x == null ? "" : x.toString();`
 
 [1] https://docs.oracle.com/javase/specs/jls/se12/jls12.pdf
+
 [2] https://jakewharton.com/androids-java-9-10-11-and-12-support/#concise-try-with-resources
