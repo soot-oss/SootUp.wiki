@@ -1,4 +1,4 @@
-Soot currently aims to support Java 6 to Java 10. To ensure compatibility, the test suite will cover the following constructs:
+Soot currently aims to support Java 6 to Java 10. To ensure compatibility, the test suite will cover the following constructs, which might not necessarily be an exhaustive list of all features:
 
 *Java 10*
 - Using type inference by declaring `var x = "";` in Java 10
