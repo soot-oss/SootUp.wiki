@@ -2,7 +2,7 @@ The Type Hierarchy Algorithm is graph-based. By iterating over all classes in th
 
 ![Type Hierarchy Graph](https://i.imgur.com/fzoXbgN.png)
 
-Each green node corresponds to an interface and each yellow note corresponds to a class. 
+Each green node corresponds to an interface and each yellow node corresponds to a class. 
 
 An _interface node_ contains edges to the interfaces it extends (`extendedInterfaces`) and to the interfaces that are extending it (`extendingInterfaces`). Additionally, there are edges to _class nodes_ that directly implement the interface (`directImplementers`). For example, `HashSet` is a direct implementer of `Set`, but `LinkedHashSet` is not.
 
