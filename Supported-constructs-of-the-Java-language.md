@@ -11,6 +11,7 @@ Soot currently aims to support Java 6 to Java 10. To ensure compatibility, the t
 
 *Java 8*
 - Default method implementations in interfaces
+- Calling default interface method implementation from implementing class: `@Override public void foo() { FooInterface.super.foo(); }`
 - `static` methods in interfaces
 - Declaring a method accepting a lambda-expression
 - Calling a method accepting a lambda-expression
