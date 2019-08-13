@@ -11,3 +11,5 @@ A _class node_ on the other hand contains an edge to its `superClass` (if presen
 To find all implementers of an interface or all subclasses of a class transitively, we only need to traverse the subgraph of the corresponding node. For example, if we would like to find all implementers of `Collection` in the above example, we would first retrieve the node for `Collection` through a `HashMap` that stores references to all nodes. After that, we would visit `Set` and then recursively the subgraph of `Set`.
 
 To transitively find all interfaces implemented by a class, we perform the same operation, except upwards instead of downwards in the graph.
+
+**Note: In the actual implementation, nodes are not doubly-linked, as the used graph library provides a way to get both incoming and outgoing edges.**
