@@ -2,7 +2,22 @@ FutureSoot has been designed with the goal of immutability in mind. This makes s
 
 # Missing setters and their subtitute
 
-Due to this goal, many classes do not have setters anymore. For example, a `Body` does not have a method `setStmts(List<Stmt> stmts)`. Instead, a method called `withStmts(List<Stmt> stmts)` has been added. This does not modify the original instance, but returns a copy that has different `stmts` than the original instance. This concept of so-called `with`-ers can be found all throughout FutureSoot.
+Due to this goal, many classes do not have setters anymore. For example, a `Body` does not have a method `setStmts(List<Stmt> stmts)`. Instead, a method called `withStmts(List<Stmt> stmts)` has been added. This does not modify the original instance, but returns a copy that has different `stmts` than the original instance. This concept of so-called `with`-ers can be found all throughout FutureSoot. A simplified example:
+
+```java
+class Pair {
+  final A a;
+  final B b;
+
+  Pair(A a, B b) {
+    this.a = a;
+    this.b = b;
+  }  
+
+  Pair withA(A a) { return new Pair(a, this.b); }
+  Pair withB(B b) { return new Pair(this.a, b); }
+}
+```
 
 In some rare cases, it was not possible to remove setters entirely yet. As users are not supposed to use these, they have been made private and exposed through dedicated accessor classes. For example:
 
