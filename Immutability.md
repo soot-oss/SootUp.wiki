@@ -5,17 +5,17 @@ FutureSoot has been designed with the goal of immutability in mind. This makes s
 Due to this goal, many classes do not have setters anymore. For example, a `Body` does not have a method `setStmts(List<Stmt> stmts)`. Instead, a method called `withStmts(List<Stmt> stmts)` has been added. This does not modify the original instance, but returns a copy that has different `stmts` than the original instance. This concept of so-called `with`-ers can be found all throughout FutureSoot. A simplified example:
 
 ```java
-class Pair {
-  final A a;
-  final B b;
+class Body {
+  final List<Stmt> stmts;
+  final List<Local> locals;
 
-  Pair(A a, B b) {
-    this.a = a;
-    this.b = b;
+  Body(List<Stmt> stmts, List<Local> locals) {
+    this.stmts = stmts;
+    this.locals = locals;
   }  
 
-  Pair withA(A a) { return new Pair(a, this.b); }
-  Pair withB(B b) { return new Pair(this.a, b); }
+  Body withStmts(List<Stmt> stmts) { return new Body(stmts, this.locals); }
+  Body withLocals(List<Local> locals) { return new Body(this.stmts, locals); }
 }
 ```
 
