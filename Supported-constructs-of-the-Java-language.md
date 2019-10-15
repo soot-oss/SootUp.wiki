@@ -30,6 +30,7 @@ Soot currently aims to support Java 6 to Java 10. To ensure compatibility, the t
 *Java 6*
 - Strings containing Unicode characters
 - Using `αρετη` as a method name
+- Using `αρετη` as a class name
 - Abstract class definition
 - Declaring a `short`/`byte`/`char`/`int`/`long`/`float`/`double` variable
 - Declaring a method returning a `short`/`byte`/`char`/`int`/`long`/`float`/`double`
