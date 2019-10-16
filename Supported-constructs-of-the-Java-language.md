@@ -66,7 +66,7 @@ Soot currently aims to support Java 6 to Java 10. To ensure compatibility, the t
 - Referencing `this`
 - Throwing an Exception
 - `throws` declarations on methods
-- Declaring a `transient` method
+- Declaring a `transient` variable
 - Declaring a `volatile` variable
 - Initializing a variable with `null`
 - Annotating a variable/method/class with an annotation like `@Nonnull`
