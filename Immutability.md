@@ -26,7 +26,7 @@ To understand this concept in more detail, consider the following example. The a
 SootClass dogClass = ...;
 SootMethod barkMethod = dogClass.getMethod(...);
 JAssignStmt wuffAssign = new JAssignStmt(
-                           new Local("$s0",                         DefaultIdentifierFactory.getClassType("java.lang.String")), 
+                           new Local("$s0", DefaultIdentifierFactory.getClassType("java.lang.String")), 
                            new StringConstant("wuff"), 
                            new NoPositionInformation()
                          );
