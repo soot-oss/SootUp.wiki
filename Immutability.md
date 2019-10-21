@@ -1,8 +1,8 @@
 FutureSoot has been designed with the goal of immutability in mind. This makes sharing objects between several entities easier, because there is no need to worry about unintended changes to other entities.
 
-# Missing setters and their subtitute
-
-Due to this goal, many classes do not have setters anymore. For example, a `Body` does not have a method `setStmts(List<Stmt> stmts)`. Instead, a method called `withStmts(List<Stmt> stmts)` has been added. This does not modify the original instance, but returns a copy that has different `stmts` than the original instance. This concept of so-called `with`-ers can be found all throughout FutureSoot. A simplified example:
+# Missing setters and their substitute
+## Withers
+Due to the immutability goal, many classes do not have setters anymore. For example, a `Body` does not have a method `setStmts(List<Stmt> stmts)`. Instead, a method called `withStmts(List<Stmt> stmts)` has been added. This does not modify the original instance, but returns a copy that has different `stmts` than the original instance. This concept of so-called `with`-ers can be found all throughout FutureSoot. A simplified example:
 
 ```java
 class Body {
@@ -19,6 +19,18 @@ class Body {
 }
 ```
 
+## Example Use Case: Replacing Statements
+To understand this concept in more detail, consider the following example. The application we're analyzing with FutureSoot contains a class `Dog` that has two methods `wagTail()` and `bark()`. The implementation of `bark()` prints out "woof". We'd like to localize this dog class and make it print "wuff" for a German audience. This can be achieved by modifying the `stmts` contained by the `Body` of the `SootMethod` belonging to the `SootClass`. The following code shows how this can be done:
+
+```java
+SootClass dogClass = ...;
+SootMethod barkMethod = dogClass.getMethod(...);
+JAssignStmt wuffAssign = new JAssignStmt(new Local("$s0", DefaultIdentifierFactory.getClassType("java.lang.String")), new StringConstant("wuff"), new NoPositionInformation());
+dogClass.withReplacedMethod(
+            barkMethod , barkMethod.withBodyStmts(newStmts -> newStmts.set(0, wuffAssign)));
+```
+
+## Hidden Setters
 In some rare cases, it was not possible to remove setters entirely yet. As users are not supposed to use these, they have been made private and exposed through dedicated accessor classes. For example:
 
 ```java
