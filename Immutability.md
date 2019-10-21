@@ -26,9 +26,15 @@ To understand this concept in more detail, consider the following example. The a
 SootClass dogClass = ...;
 SootMethod barkMethod = dogClass.getMethod(...);
 JAssignStmt wuffAssign = new JAssignStmt(new Local("$s0", DefaultIdentifierFactory.getClassType("java.lang.String")), new StringConstant("wuff"), new NoPositionInformation());
-dogClass.withReplacedMethod(
-            barkMethod , barkMethod.withBodyStmts(newStmts -> newStmts.set(0, wuffAssign)));
+SootClass germanDogClass = dogClass.withReplacedMethod(
+            barkMethod, barkMethod.withBodyStmts(newStmts -> newStmts.set(0, wuffAssign)));
 ```
+
+As illustrated in the below diagram, this creates a new `JAssignStmt` that assigns "wuff" to the local variable `$s0` that contained "woof" before. As entities are immutable, we can't modify the `stmts` of the initial `barkMethod()`. Therefore, `barkMethod.withBodyStmts(...)` returns a new `SootMethod` in which the statement at position `0` was replaced by the `wuffAssign` statement we just created. Finally, we need to create a new `SootClass` for the German dog, because the original `SootClass` also can't be modified. `dogClass.withReplacedMethod(...)` does this by replacing the method defined by its first argument with the second argument.
+
+
+
+The diagram also illustrates which entities are shared and which have to be newly created. Shared entities are indicated by their greyish-yellow background. In this case, the entire `wagTail()` method can be shared between the two SootClasses as it was not modified at all. On the other hand, the `bark()` method has been copied with the exception of the last two statements as we haven't modified those.
 
 ## Hidden Setters
 In some rare cases, it was not possible to remove setters entirely yet. As users are not supposed to use these, they have been made private and exposed through dedicated accessor classes. For example:
