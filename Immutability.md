@@ -40,7 +40,7 @@ As illustrated in the below diagram, this creates a new `JAssignStmt` that assig
 
 ![Immutability Diagram](images/immutability-diagram.svg)
 
-The diagram also illustrates which entities are shared and which have to be newly created. Shared entities are indicated by their greyish-yellow background. In this case, the entire `wagTail()` method can be shared between the two SootClasses as it was not modified at all. On the other hand, the `bark()` method has been copied with the exception of the last two statements as we haven't modified those.
+The diagram also illustrates which entities are shared and which have to be newly created. Shared entities are indicated by their green background. In this case, the entire `wagTail()` method can be shared between the two SootClasses as it was not modified at all. On the other hand, the `bark()` method has been copied with the exception of the last two statements as we haven't modified those.
 
 ## Hidden Setters
 In some rare cases, it was not possible to remove setters entirely yet. As users are not supposed to use these, they have been made private and exposed through dedicated accessor classes. For example:
