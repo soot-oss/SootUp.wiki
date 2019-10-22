@@ -113,7 +113,7 @@
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="30.0" width="337.0" x="462.6" y="445.201171875"/>
-          <y:Fill color="#C4C789" transparent="false"/>
+          <y:Fill color="#C0C0C0" transparent="false"/>
           <y:BorderStyle color="#000000" raised="false" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="98.716796875" x="119.1416015625" xml:space="preserve" y="-1.701171875">&lt;&lt;JAssignStmt&gt;&gt;
 "$s0 = "woof"<y:LabelModel><y:SmartNodeLabelModel distance="4.0"/></y:LabelModel><y:ModelParameter><y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/></y:ModelParameter></y:NodeLabel>
@@ -137,7 +137,7 @@
       <data key="d6">
         <y:ShapeNode>
           <y:Geometry height="30.0" width="337.0" x="462.6" y="549.701171875"/>
-          <y:Fill color="#C0C0C0" transparent="false"/>
+          <y:Fill color="#C4C789" transparent="false"/>
           <y:BorderStyle color="#000000" raised="false" type="line" width="1.0"/>
           <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="331.322265625" x="2.8388671875" xml:space="preserve" y="-1.701171875">&lt;&lt;JInvokeStmt&gt;&gt;
 "virtualinvoke $r0.&lt;java.io.PrintStream: void println(int)&gt;($s0)"<y:LabelModel><y:SmartNodeLabelModel distance="4.0"/></y:LabelModel><y:ModelParameter><y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/></y:ModelParameter></y:NodeLabel>
