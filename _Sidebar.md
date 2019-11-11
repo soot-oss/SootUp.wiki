@@ -1,5 +1,6 @@
  # Table of Contents
  * [[Home]]
+ * [Understanding Soot's Architecture](https://github.com/secure-software-engineering/soot-reloaded/wiki/Understanding-Soot's-Architecture)
  * [Actor model for new soot](https://github.com/secure-software-engineering/soot-reloaded/wiki/Actor-model-for-new-soot)
  * [Coding guidelines](https://github.com/secure-software-engineering/soot-reloaded/wiki/coding-guidelines)
    * [Immutability](https://github.com/secure-software-engineering/soot-reloaded/wiki/Immutability)
