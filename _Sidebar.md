@@ -12,3 +12,4 @@
  * [Contribution to Soot-reloaded](https://github.com/secure-software-engineering/soot-reloaded/wiki/contribution-to-soot-reloaded)
 * [Kickoff meeting](https://github.com/secure-software-engineering/soot-reloaded/wiki/kickoff-meeting)
 * [Supported constructs of the Java language](https://github.com/secure-software-engineering/soot-reloaded/wiki/Supported-constructs-of-the-Java-language)
+* [Type Hierarchy Algorithm](https://github.com/secure-software-engineering/soot-reloaded/wiki/Type-Hierarchy-Algorithm)
