@@ -1,0 +1,105 @@
+* Python
+** Notes
+- Python can be compiled into JVML
+  - [[https://www.jython.org][jython.org (Active Development)]]
+  - [[https://www.jython.org/jython-old-sites/archive/21/docs/jythonc.html][Compiling Python Source to Real Java Classes]]
+
+** Package Structure
+
+| =Path= (rel. to root)   | Purpose                             |
+|-------------------------+-------------------------------------|
+| =./requirements.txt=    | Development dependencies            |
+| =./Makefile=            | Generic management tasks            |
+| =./setup.py=            | Package and distribution Management |
+|-------------------------+-------------------------------------|
+| =./sample_module/= or   | Modules / Packages                  |
+| =./sample_module.py=    |                                     |
+|-------------------------+-------------------------------------|
+| =./tests/= or           | Integration and unit tests          |
+| =./sample_test.py=      |                                     |
+|-------------------------+-------------------------------------|
+| =./docs/=               | Documentation                       |
+| =./LICENSE=             | License                             |
+| =./README=              | Readme                              |
+
+** Modules / Packages
+- One of the main abstraction layers commonly used in Python projects
+  - Any Python file is a *module*
+  - A collection of modules is a *package*
+  - [[https://stackoverflow.com/questions/7948494/whats-the-difference-between-a-python-module-and-a-python-package][Difference Package & Module]]
+- Packages are lowercase folders containing a =__init__.py= file
+  - Python projects tend to be smaller projects java projects
+  - \implies Modules are usually placed in the root directory
+
+#+begin_quote
+Python defines two types of packages, regular packages and namespace packages. Regular packages are traditional packages as they existed in Python 3.2 and earlier. A regular package is typically implemented as a directory containing an __init__.py file. When a regular package is imported, this __init__.py file is implicitly executed, and the objects it defines are bound to names in the package’s namespace. The __init__.py file can contain the same Python code that any other module can contain, and Python will add some additional attributes to the module when it is imported.
+#+end_quote
+
+[[https://docs.python.org/3/reference/import.html#regular-packages][~3 minute read regarding old / new packages]]
+
+*** __init__.py file
+- Python searches a list of directories to resolve names in, e.g., import statements
+- can be any directory, even arbitrary ones added by the end user
+- Problem: Directories that share a name with a valid Python module (e.g., =string=)
+- Solution: It ignores directories which do not contain a file named =__init__.py=
+
+- This file can be blank, but usually imports all public* methods
+  - (* Python does not have public / private methods in a Java sense. In this case public refers to the methods the developer wants to expose to the user)
+
+#+BEGIN_SRC
+# Content of sample_module
+.
+└── sample_module
+    ├── __init__.py
+    ├── file1.py
+    ├── file2.py
+    └── file3.py
+#+END_SRC
+
+#+BEGIN_SRC python
+  # inside __init__.py
+  from file1 import *
+  from file2 import *
+  from file3 import *
+#+END_SRC
+
+[[https://stackoverflow.com/questions/448271/what-is-init-py-for][Source]]
+*** Naming Conventions
+
+#+begin_quote
+    Modules should have short, all-lowercase names. Underscores can be used in the module name if it improves readability. Python packages should also have short, all-lowercase names, although the use of underscores is discouraged.
+#+end_quote
+
+More: [[https://www.python.org/dev/peps/pep-0008/#package-and-module-names][Python Enhancement Proposals 8]]
+**  Setup File Sample
+- Main setup file in project root called =setup.py=
+  - Contains a single =setuptools.setup()= call with parameters providing the projects meta-data and dependencies
+
+  Sample:
+#+BEGIN_SRC python
+import setuptools
+
+setuptools.setup(
+    name                          = 'Sample Project',
+    version                       = '0.10.0',
+    author                        = 'Author Name',
+    author_email                  = 'a@b.com',
+    description                   = 'Description',
+    long_description              = long_desc,
+    long_description_content_type = 'text/markdown',
+    license                       = 'MIT',
+    url                           = 'https://github.com/...',
+    packages                      = setuptools.find_packages(exclude = ('tests', 'docs')),
+    entry_points                  = {
+                                        'console_scripts': ['sample_project=project.__main__:main']
+                                    },
+    install_requires              = ['dependency==2.1.11'],
+
+    classifiers                   = [
+                                        'Programming Language :: Python :: 3',
+                                        'License :: OSI Approved :: MIT License',
+                                        'Operating System :: OS Independent',
+                                    ]
+)
+#+END_SRC
+
