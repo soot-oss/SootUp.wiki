@@ -7,7 +7,6 @@
  * [Design of Update mechanism](https://github.com/secure-software-engineering/soot-reloaded/wiki/Design-of-update-mechanism)
  * [Jimple Grammar](https://github.com/secure-software-engineering/soot-reloaded/wiki/Jimple-Grammar)
 * **Coding Conventions**
-  * [Formatting](https://github.com/secure-software-engineering/soot-reloaded/wiki/Formatting)
   * [License Header](https://github.com/secure-software-engineering/soot-reloaded/wiki/License-Header)
  * [Contribution to Soot-reloaded](https://github.com/secure-software-engineering/soot-reloaded/wiki/contribution-to-soot-reloaded)
 * [Kickoff meeting](https://github.com/secure-software-engineering/soot-reloaded/wiki/kickoff-meeting)
