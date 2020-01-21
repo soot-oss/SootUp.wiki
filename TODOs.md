@@ -55,8 +55,10 @@
 - [ ] JCG Tests for call graph soundness 
 
 # 4. Outputs 
-- [ ] Jimple
-- [ ] Byte code 
+- [ ] .jimple
+- [ ] .class
+- [ ] .jar
+- [ ] .apk 
 
 # 5. Frameworks
 - [ ] IFDS/IDE
