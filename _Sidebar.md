@@ -1,5 +1,6 @@
  # Table of Contents
- * [[Home]]
+ * [[Home]] 
+ * [TODOs](https://github.com/secure-software-engineering/soot-reloaded/wiki/TODOs)
  * [Understanding Soot's Architecture](https://github.com/secure-software-engineering/soot-reloaded/wiki/Understanding-Soot's-Architecture)
  * [Coding guidelines](https://github.com/secure-software-engineering/soot-reloaded/wiki/coding-guidelines)
    * [Immutability](https://github.com/secure-software-engineering/soot-reloaded/wiki/Immutability)
