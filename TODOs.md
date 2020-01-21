@@ -26,7 +26,7 @@
 
 ## Algorithms
 - [ ] Type Inference Algorithm 
-- [ ] Body Interceptors(Transformers)
+- [ ] Body Interceptors(Transformers) in jb phase
   - [ ] ConditionalBranchFolder
   - [ ] DeadAssignmentEliminator
   - [ ] CopyPropagator
@@ -39,6 +39,8 @@
   - [ ] DuplicateCatchAllTrapRemover
   - [ ] CastAndReturnInliner
   - [ ] NopEliminator
+- [ ] Body Interceptors not in jb phase
+  - [ ] Single Static Assignment
 ## Testing 
 - [ ] Minimal tests for untyped Jimple
 - [ ] Minimal tests for final Jimple after applying body interceptors 
