@@ -55,7 +55,18 @@
 
 ## Testing
 - [ ] Tests for Type Hierarchy Resolver 
-- [ ] JCG Tests for call graph soundness 
+- [ ] JCG Tests for call graph soundness
+- [ ] Class A extend Class B
+- [ ] Class A extends abstract Class B
+- [ ] Class A implement interface B
+- [ ] Class A override Class B methods
+- [ ] Class A extends Class B and contain additional methods (which is not available in Class B)
+- [ ] Class A access data in Class B through public methods
+- [ ] Class A access data in Class B through protected methods
+- [ ] Class A access data in Class B directly
+- [ ] Class A and extended class B inherit from Object class
+- [ ] Transitivity (If A extends B and B extends C, then A extends C)
+- [x] Multiple interface implementation
 
 # 4. Outputs 
 - [ ] .jimple
