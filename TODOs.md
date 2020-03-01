@@ -56,17 +56,21 @@
 ## Testing
 - [ ] Tests for Type Hierarchy Resolver 
 - [ ] JCG Tests for call graph soundness
-- [ ] Class A extend Class B
-- [ ] Class A extends abstract Class B
-- [ ] Class A implement interface B
-- [ ] Class A override Class B methods
-- [ ] Class A extends Class B and contain additional methods (which is not available in Class B)
-- [ ] Class A access data in Class B through public methods
-- [ ] Class A access data in Class B through protected methods
-- [ ] Class A access data in Class B directly
+
+- [x] Class A extend Class B (ClassInheritanceTest.java)
+- [x] Class A extends abstract Class B (AbstractClassInheritanceTest.java)
+- [x] Class A implement interface B (InterfaceImplementationTest.java)
+- [x] Class A implement interface B and interface B extends another interface (InterfaceInheritanceTest.java)
+- [x] Class A override Class B methods (MethodOverridingTest.java)
+- [x] Transitivity (If A extends B and B extends C, then A extends C) (InheritanceTransitivityTest.java)
+- [x] Multiple interface implementation (MultiInterfaceImplementationTest.java)
+- [x] Class A access data in Class B directly (InheritPublicDataTest.java)
+- [x] Class A access data in Class B through public methods (InheritDataWithPublicMethodTest.java)
+- [x] Class A access data in Class B through protected methods (InheritDataWithProtectedMethodTest.java)
+
+- [ ] Class A extends Class B and contains additional methods (which is not available in Class B)
 - [ ] Class A and extended class B inherit from Object class
-- [ ] Transitivity (If A extends B and B extends C, then A extends C)
-- [x] Multiple interface implementation
+
 
 # 4. Outputs 
 - [ ] .jimple
