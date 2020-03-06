@@ -1,4 +1,4 @@
-# 0. Inputs
+# Inputs
 - [X] .java
 - [X] .class
 - [X] .jar
@@ -7,7 +7,12 @@
 - [ ] .war
 - [ ] .apk
 
-# 1. Java Source Code Front End
+# IR
+## Jimple
+- [X] merge switch statement
+- [ ] getters for def and use
+
+# Java Source Code Front End
 ## Language Features
 - [X] Java 7 
 - [ ] Annotation, not modeled yet. 
@@ -21,7 +26,7 @@
 ## Testing 
 - [X] Minimal tests for all features
 
-# 2. Java Byte Code Front End
+# Java Byte Code Front End
 ## Language Features 
 - [ ] Determine which features are not supported
 
@@ -46,7 +51,7 @@
 - [ ] Minimal tests for untyped Jimple
 - [ ] Minimal tests for final Jimple after applying body interceptors 
 
-# 3. Call Graph Algorithm 
+# Call Graph Algorithm 
 - [X] Type Hierarchy Resolver 
 - [ ] CHA
 - [ ] RTA
@@ -69,12 +74,12 @@
    - [ ] Class A and extended class B inherit from Object class
 - [ ] JCG Tests for call graph soundness
 
-# 4. Outputs 
+# Outputs 
 - [ ] .jimple
 - [ ] .class
 - [ ] .jar
 - [ ] .apk 
 
-# 5. Frameworks
+# Frameworks
 - [ ] IFDS/IDE
 - [ ] VASCO
