@@ -6,6 +6,7 @@
    * [Immutability](https://github.com/secure-software-engineering/soot-reloaded/wiki/Immutability)
  * [Design of Update mechanism](https://github.com/secure-software-engineering/soot-reloaded/wiki/Design-of-update-mechanism)
  * [Jimple Grammar](https://github.com/secure-software-engineering/soot-reloaded/wiki/Jimple-Grammar)
+ * [Generate Jimple Parser](https://github.com/secure-software-engineering/soot-reloaded/wiki/Generate-Jimple-Parser)
 * **Coding Conventions**
   * [License Header](https://github.com/secure-software-engineering/soot-reloaded/wiki/License-Header)
  * [Contribution to Soot-reloaded](https://github.com/secure-software-engineering/soot-reloaded/wiki/contribution-to-soot-reloaded)
