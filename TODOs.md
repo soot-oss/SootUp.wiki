@@ -11,11 +11,10 @@
 ## Jimple
 - [X] merge switch statement
 ### - getters for def and use
-#### - Stmt
 - [ ] AbstractStmt
-      - [ ] AbstractStmt
-        - [ ] JAssignStmt
-        - [ ] JidentitiyStmt
+  - [ ] AbstractStmt
+    - [ ] JAssignStmt
+    - [ ] JidentitiyStmt
  
 # Java Source Code Front End
 ## Language Features
