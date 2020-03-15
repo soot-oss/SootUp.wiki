@@ -10,25 +10,7 @@
 # IR
 ## Jimple
 - [X] merge switch statement
-### - getters for def and use
-- [ ] AbstractStmt
-  - [x] AbstractStmt
-    - [x] JAssignStmt
-    - [x] JidentitiyStmt
-  - [ ] JReturnVoidStmt
-  - [ ] JInvokeStmt
-  - [ ] JNopStmt
-  - [ ] JIfStmt
-  - [ ] AbstractOpStmt
-    - [ ] JThrowStmt
-    - [ ] JReturnStmt
-    - [ ] JExitMonitorStmt
-    - [ ] JEnterMonitorStmt
-  - [ ] JSwitchStmt
-  - [ ] JGotoStmt
-  - [ ] JBreakpointStmt
-  - [ ] JRetStmt
-
+- [x] getters for def and use
  
 # Java Source Code Front End
 ## Language Features
