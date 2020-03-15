@@ -12,9 +12,9 @@
 - [X] merge switch statement
 ### - getters for def and use
 - [ ] AbstractStmt
-  - [ ] AbstractStmt
+  - [x] AbstractStmt
     - [x] JAssignStmt
-    - [ ] JidentitiyStmt
+    - [x] JidentitiyStmt
   - [ ] JReturnVoidStmt
   - [ ] JInvokeStmt
   - [ ] JNopStmt
