@@ -13,7 +13,7 @@
 ### - getters for def and use
 - [ ] AbstractStmt
   - [ ] AbstractStmt
-    - [ ] JAssignStmt
+    - [x] JAssignStmt
     - [ ] JidentitiyStmt
   - [ ] JReturnVoidStmt
   - [ ] JInvokeStmt
