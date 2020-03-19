@@ -72,8 +72,8 @@
    - [x] Class A access data in Class B directly (InheritPublicDataTest.java)
    - [x] Class A access data in Class B through public methods (InheritDataWithPublicMethodTest.java)
    - [x] Class A access data in Class B through protected methods (InheritDataWithProtectedMethodTest.java)
-   - [ ] Class A extends Class B and contains additional methods (which is not available in Class B)
-   - [ ] Class A and extended class B inherit from Object class
+   - [x] Class A extends Class B and contains additional methods (which is not available in Class B)
+   - [x] Class A and extended class B inherit from Object class
 - [ ] JCG Tests for call graph soundness
 
 # Outputs 
