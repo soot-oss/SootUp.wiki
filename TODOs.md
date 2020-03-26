@@ -10,7 +10,7 @@
 # IR
 ## Jimple
 - [X] merge switch statement
-- [ ] getters for def and use
+- [X] getters for def and use
  
 # Java Source Code Front End
 ## Language Features
