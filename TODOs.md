@@ -40,7 +40,7 @@
   - [ ] CopyPropagator
   - [ ] LocalNameStandardizer
   - [ ] TypeAssigner
-  - [ ] UnusedLocalEliminator
+  - [X] UnusedLocalEliminator
   - [ ] Aggregator
   - [ ] LocalSplitter
   - [ ] UnreachableCodeEliminator
