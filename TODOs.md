@@ -45,7 +45,7 @@
   - [ ] LocalSplitter
   - [ ] UnreachableCodeEliminator
   - [ ] DuplicateCatchAllTrapRemover
-  - [ ] CastAndReturnInliner
+  - [X] CastAndReturnInliner
   - [X] NopEliminator
 - [ ] Body Interceptors not in jb phase
   - [ ] Single Static Assignment
