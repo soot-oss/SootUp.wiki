@@ -44,7 +44,7 @@
   - [ ] Aggregator
   - [ ] LocalSplitter
   - [ ] UnreachableCodeEliminator
-  - [ ] DuplicateCatchAllTrapRemover
+  - [X] DuplicateCatchAllTrapRemover
   - [X] CastAndReturnInliner
   - [X] NopEliminator
 - [ ] Body Interceptors not in jb phase
