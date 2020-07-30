@@ -87,9 +87,7 @@ Stmt
 |---DefinitionStmt
 |   |---AssignStmt
 |   |---IdentityStmt
-|---SwitchStmt 
-|   |---LookupSwitchStmt (java bytecode)
-|   |---TableSwitchStmt (java bytecode)
+|---SwitchStmt (LookupSwitchStmt and TableSwitchStmt in old soot are merged)
 |---RetStmt (java bytecode)
 |---MonitorStmt
 |   |---EnterMonitorStmt (java bytecode)
