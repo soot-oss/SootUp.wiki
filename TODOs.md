@@ -61,7 +61,7 @@
 - [ ] SPARK
 
 ## Testing
-- [ ] Tests for Type Hierarchy Resolver 
+- [X] Tests for Type Hierarchy Resolver 
    - [x] Class A extend Class B (ClassInheritanceTest.java)
    - [x] Class A extends abstract Class B (AbstractClassInheritanceTest.java)
    - [x] Class A implement interface B (InterfaceImplementationTest.java)
