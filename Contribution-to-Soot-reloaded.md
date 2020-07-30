@@ -15,7 +15,7 @@ Pull requests will have to conform to [Google's Java Style Guide](https://google
 A tutorial on how to apply automatic formatting and style enhancements can be found [here](https://github.com/secure-software-engineering/soot-reloaded/wiki/Formatting).
 
 Compliance with our guidelines is ensured by the Maven Checkstyle plugin. One can run the checks by invoking `mvn com.coveo:fmt-maven-plugin:check`.
-Our build server will reject pull requests with existing violations. 
+Our build server will reject pull requests with existing violations. Run `mvn com.coveo:fmt-maven-plugin:format` to format the code automatically.
 
 ### License header
 
