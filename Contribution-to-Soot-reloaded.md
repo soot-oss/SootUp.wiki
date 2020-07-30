@@ -7,6 +7,7 @@ For new features and fixes, please create a new branch with a corresponding pref
 ## Pull Request  
 
 To fix a problem in Soot or to contribute to Soot you can fork the Soot project on GitHub. This will generate a personal cloned repository for you to work on. To reincorporate your changes into Soot after they have been completed and tested, just send us a [pull request](https://help.github.com/articles/using-pull-requests). This will allow us to review your changes and merge them into the develop branch.
+Please read [this](https://github.com/secure-software-engineering/soot-reloaded/issues/98) before submitting pull request. 
 
 ### Style guidelines
 
