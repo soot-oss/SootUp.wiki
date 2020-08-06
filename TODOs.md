@@ -35,7 +35,7 @@
 # Algorithms
 - [ ] Type Inference Algorithm 
 - [ ] Body Interceptors(Transformers) in jb phase
-  - [ ] ConditionalBranchFolder
+  - [X] ConditionalBranchFolder
   - [ ] DeadAssignmentEliminator
   - [ ] CopyPropagator
   - [ ] LocalNameStandardizer
