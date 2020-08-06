@@ -4,7 +4,7 @@
 - [X] .jar
 - [ ] .jimple 
 - [ ] Multi-Release Jar files since Java 9  
-- [ ] .war
+- [X] .war
 - [ ] .apk
 
 # IR
