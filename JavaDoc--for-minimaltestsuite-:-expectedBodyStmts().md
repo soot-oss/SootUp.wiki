@@ -3,7 +3,7 @@ Objective: To relate the jimple statements from `expectedBodtStmts(*)()` with co
 Steps: 
 1. Add the new java source code files in a directory.
 2. Update the variable `srcTargetDir` to set the source directory.
-3. Execute `srcCodeForTest.py`
+3. Execute `root\shared-test-resources\srcCodeForTest.py`
 4. Run the maven format plugin after unit test files are updated with the source code.
 
 Note: 
