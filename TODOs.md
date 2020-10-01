@@ -42,7 +42,7 @@
   - [ ] TypeAssigner
   - [X] UnusedLocalEliminator
   - [ ] Aggregator
-  - [ ] LocalSplitter
+  - [X] LocalSplitter
   - [ ] UnreachableCodeEliminator
   - [X] DuplicateCatchAllTrapRemover
   - [X] CastAndReturnInliner
@@ -50,7 +50,7 @@
 - [ ] Body Interceptors not in jb phase
   - [ ] Single Static Assignment
 ## Testing 
-- [ ] Minimal tests for untyped Jimple
+- [X] Minimal tests for untyped Jimple
 - [ ] Minimal tests for final Jimple after applying body interceptors 
 
 # Call Graph Algorithm 
