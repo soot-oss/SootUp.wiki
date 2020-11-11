@@ -1,4 +1,4 @@
-**The license header hat to be present in each file right after the _package declaration_**
+**The license header has to be present in each file right after the _package declaration_**
 
 ```
 /*-
