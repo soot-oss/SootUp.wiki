@@ -2,7 +2,7 @@
 - [X] .java
 - [X] .class
 - [X] .jar
-- [ ] .jimple 
+- [X] .jimple 
 - [ ] Multi-Release Jar files since Java 9  
 - [X] .war
 - [ ] .apk
@@ -77,7 +77,7 @@
 - [ ] JCG Tests for call graph soundness
 
 # Outputs 
-- [ ] .jimple
+- [X] .jimple
 - [ ] .class
 - [ ] .jar
 - [ ] .apk 
