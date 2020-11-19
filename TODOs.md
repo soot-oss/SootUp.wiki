@@ -43,6 +43,8 @@
   - [X] UnusedLocalEliminator
   - [ ] Aggregator
   - [X] LocalSplitter
+  - [ ] LocalPacker
+  - [ ] TrapTightener
   - [ ] UnreachableCodeEliminator
   - [X] DuplicateCatchAllTrapRemover
   - [X] CastAndReturnInliner
