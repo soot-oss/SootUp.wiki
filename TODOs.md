@@ -37,7 +37,8 @@
 - [ ] Body Interceptors(Transformers) in jb phase
   - [X] ConditionalBranchFolder
   - [X] DeadAssignmentEliminator
-  - [ ] CopyPropagator
+  - [X] CopyPropagator
+  - [X] ConstantPropagatorAndFolder
   - [ ] LocalNameStandardizer
   - [ ] TypeAssigner
   - [X] UnusedLocalEliminator
