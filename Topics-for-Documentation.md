@@ -4,7 +4,7 @@ List of topics that should be documented, with examples/tutorials.
    - [ ] general Jimple Introduction (beginner level), changes from old Soot, a list of implications --> Validators
    - [ ] StmtGraph representation (former array of `Stmt`s, branching information stored inside the `BranchingStmt`s)
    
-- Getting Started Examples (have the corresponding example code in a test folder so we are informed i.e. a test fails if code gets outdated)
+- Getting started examples (have the corresponding example code in a test folder so we are informed i.e. a test fails if code gets outdated -> maybe use: https://github.com/peaceiris/actions-gh-pages to deploy tutorial tests to pages from develop branch)
    - [ ] set up soot dependency (not really necessary but copy/paste code is always nice2have for an easy setup/beginning)
    - [ ] set up different input files and configuration (`Project`)
    - [ ] getting/retrieving a `SootClass` (`View`)
