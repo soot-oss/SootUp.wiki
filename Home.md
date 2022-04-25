@@ -8,4 +8,4 @@ The core part of FutureSoot is the FutureSoot library. It converts Java bytecode
 
 The other parts make use of the FutureSoot library. The console application allows the execution of code analysis on the command line, and the [LSP](https://microsoft.github.io/language-server-protocol/) plug-in [JimpleLSP](https://github.com/swissiety/Jimplelsp) allows the integration of FutureSoot into development environments, such as [Eclipse](https://www.eclipse.org/), [IntelliJ IDEA](https://www.jetbrains.com/idea/), and many others supporting LSP.
 
-This GitHub repository contains the FutureSoot library. The other parts will be developed in independent repositories.
+This GitHub repository contains the FutureSoot library. The other parts are developed in independent repositories.
