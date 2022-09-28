@@ -42,15 +42,15 @@
   - [X] LocalNameStandardizer
   - [X] UnusedLocalEliminator
   - [X] Aggregator
-  - [X] LocalSplitter
-  - [X] LocalPacker
-  - [X] TrapTightener
+  - [ ] LocalSplitter
+  - [ ] LocalPacker
+  - [ ] TrapTightener
   - [X] UnreachableCodeEliminator
   - [X] DuplicateCatchAllTrapRemover
   - [X] CastAndReturnInliner
   - [X] NopEliminator
-- [X] Body Interceptors not in jb phase
-  - [X] Single Static Assignment
+- [ ] Body Interceptors not in jb phase
+  - [ ] Single Static Assignment
 
 ## Testing 
 - [X] Minimal tests for untyped Jimple
