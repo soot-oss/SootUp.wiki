@@ -1,5 +1,24 @@
 Soot currently aims to support Java 6 to Java 10. To ensure compatibility, the test suite will cover the following constructs, which might not necessarily be an exhaustive list of all features:
 
+*Java 19*
+*Java 18*
+*Java 17*
+*Java 16*
+
+*Java 15*
+- Strings over multiple Lines
+
+*Java 14*
+
+*Java 13*
+- Assignments of Switch in context with Yield
+
+*Java 12*
+- Arrow Notation in switchcase
+
+*Java 11*
+- TypeInference for lambda functions
+
 *Java 10*
 - Using type inference by declaring `var x = "";` in Java 10
 
