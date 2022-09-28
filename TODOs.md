@@ -46,7 +46,7 @@
   - [ ] LocalPacker
   - [ ] TrapTightener
   - [X] UnreachableCodeEliminator
-  - [X] DuplicateCatchAllTrapRemover
+  - [X] DuplicateCatchAllTrapRemover (handled already in stmt graph)
   - [X] CastAndReturnInliner
   - [X] NopEliminator
 - [ ] Body Interceptors not in jb phase
