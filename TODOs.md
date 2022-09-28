@@ -3,9 +3,9 @@
 - [X] .class
 - [X] .jar
 - [X] .jimple 
-- [ ] Multi-Release Jar files since Java 9  
+- [X] Multi-Release Jar files since Java 9  
 - [X] .war
-- [ ] .apk
+- [X] .apk
 
 # IR
 ## Jimple
@@ -28,38 +28,38 @@
 
 # Java Byte Code Front End
 ## Language Features 
-- [ ] Determine which features are not supported
+- [X] Features in this list are supported: https://github.com/secure-software-engineering/soot-reloaded/wiki/Supported-constructs-of-the-Java-language
 
 # Jimple Front End
 
 # Algorithms
-- [ ] Type Inference Algorithm 
-- [ ] Body Interceptors(Transformers) in jb phase
+- [ ] Type Inference Algorithm / TypeAssigner
+- [X] Body Interceptors(Transformers) in jb phase
   - [X] ConditionalBranchFolder
   - [X] DeadAssignmentEliminator
   - [X] CopyPropagator
   - [X] ConstantPropagatorAndFolder
-  - [ ] LocalNameStandardizer
-  - [ ] TypeAssigner
+  - [X] LocalNameStandardizer
   - [X] UnusedLocalEliminator
-  - [ ] Aggregator
+  - [X] Aggregator
   - [X] LocalSplitter
-  - [ ] LocalPacker
-  - [ ] TrapTightener
-  - [ ] UnreachableCodeEliminator
+  - [X] LocalPacker
+  - [X] TrapTightener
+  - [X] UnreachableCodeEliminator
   - [X] DuplicateCatchAllTrapRemover
   - [X] CastAndReturnInliner
   - [X] NopEliminator
-- [ ] Body Interceptors not in jb phase
-  - [ ] Single Static Assignment
+- [X] Body Interceptors not in jb phase
+  - [X] Single Static Assignment
+
 ## Testing 
 - [X] Minimal tests for untyped Jimple
 - [ ] Minimal tests for final Jimple after applying body interceptors 
 
 # Call Graph Algorithm 
 - [X] Type Hierarchy Resolver 
-- [ ] CHA
-- [ ] RTA
+- [X] CHA
+- [X] RTA
 - [ ] VTA
 - [ ] SPARK
 
