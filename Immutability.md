@@ -1,8 +1,8 @@
-FutureSoot has been designed with the goal of immutability in mind. This makes sharing objects between several entities easier, because there is no need to worry about unintended changes to other entities.
+SootUp has been designed with the goal of immutability in mind. This makes sharing objects between several entities easier, because there is no need to worry about unintended changes to other entities.
 
 # Missing setters and their substitute
 ## Withers
-Due to the immutability goal, many classes do not have setters anymore. For example, a `Body` does not have a method `setStmts(List<Stmt> stmts)`. Instead, a method called `withStmts(List<Stmt> stmts)` has been added. This does not modify the original instance, but returns a copy that has different `stmts` than the original instance. This concept of so-called `with`-ers can be found all throughout FutureSoot. A simplified example:
+Due to the immutability goal, many classes do not have setters anymore. For example, a `Body` does not have a method `setStmts(List<Stmt> stmts)`. Instead, a method called `withStmts(List<Stmt> stmts)` has been added. This does not modify the original instance, but returns a copy that has different `stmts` than the original instance. This concept of so-called `with`-ers can be found all throughout SootUp. A simplified example:
 
 ```java
 class Body {
@@ -20,7 +20,7 @@ class Body {
 ```
 
 ## Example Use Case: Replacing Statements
-To understand this concept in more detail, consider the following example. The application we're analyzing with FutureSoot contains a class `Dog` that has two methods `wagTail()` and `bark()`. The implementation of `bark()` prints out "woof". We'd like to localize this dog class and make it print "wuff" for a German audience. This can be achieved by modifying the `stmts` contained by the `Body` of the `SootMethod` belonging to the `SootClass`. The following code shows how this can be done:
+To understand this concept in more detail, consider the following example. The application we're analyzing with SootUp contains a class `Dog` that has two methods `wagTail()` and `bark()`. The implementation of `bark()` prints out "woof". We'd like to localize this dog class and make it print "wuff" for a German audience. This can be achieved by modifying the `stmts` contained by the `Body` of the `SootMethod` belonging to the `SootClass`. The following code shows how this can be done:
 
 ```java
 SootClass dogClass = ...;
@@ -58,7 +58,7 @@ class NotQuiteImmutable {
 }
 ```
 
-The deliberately obscure name is supposed to discourage users from using these methods, as they are meant to be internal APIs. While this cannot guarantee that users will not use them regardless, the documentation makes clear that this is unsupported and may be removed in the future. The goal is to get rid of this mechanism as soon as all algorithms that rely on them have been migrated. Additionally, FutureSoot needs to ensure that a user does not see any changes to objects they consider immutable.
+The deliberately obscure name is supposed to discourage users from using these methods, as they are meant to be internal APIs. While this cannot guarantee that users will not use them regardless, the documentation makes clear that this is unsupported and may be removed in the future. The goal is to get rid of this mechanism as soon as all algorithms that rely on them have been migrated. Additionally, SootUp needs to ensure that a user does not see any changes to objects they consider immutable.
 
 # Other kinds of immutability
 In some cases, we are forced to return objects conforming to mutable APIs for pragmatic reasons. A lot of APIs return lists and other collections of data, but unfortunately the JDK's Collections API is mutable by default. This means that we cannot hide methods such as `List<T>.add(T t)` from users; however, we expect users not to call them. To prevent the use of these methods, publicly exposed collections should throw exceptions when mutating methods are called. This can be easily achieved by using the various `Collections.unmodifiableXYZ(...)` APIs to create a read-only view of a read-write collection or `ImmutableUtils.immutableXYZ(...)` to create fully immutable collections.
