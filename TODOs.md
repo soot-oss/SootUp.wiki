@@ -86,5 +86,5 @@
 - [ ] .apk 
 
 # Frameworks
-- [ ] IFDS/IDE
+- [X] IFDS/IDE
 - [ ] VASCO
