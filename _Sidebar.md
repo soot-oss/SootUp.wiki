@@ -16,7 +16,7 @@
 
 * **Coding Conventions**
   * [License Header](https://github.com/secure-software-engineering/SootUp/wiki/License-Header)
-  * [Contribution to SootUp](https://github.com/secure-software-engineering/SootUp/wiki/contribution-to-soot-reloaded)
+  * [Contribution to SootUp](https://github.com/secure-software-engineering/SootUp/wiki/contribution-to-SootUp)
 
 
 
