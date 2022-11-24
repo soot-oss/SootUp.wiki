@@ -1,6 +1,5 @@
  # Table of Contents
  * [[Home]] 
- * [[Current Plan]]
 * **Goals**
   * [TODOs](https://github.com/secure-software-engineering/SootUp/wiki/TODOs)
   * [Kickoff meeting](https://github.com/secure-software-engineering/SootUp/wiki/kickoff-meeting)
