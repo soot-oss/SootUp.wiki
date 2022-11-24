@@ -1,1 +1,0 @@
-[Click to see the slides about using akka for new soot](https://github.com/secure-software-engineering/soot-reloaded/blob/master/design/Akka.pdf)
