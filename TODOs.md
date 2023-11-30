@@ -33,7 +33,7 @@
 # Jimple Front End
 
 # Algorithms
-- [ ] Type Inference Algorithm / TypeAssigner
+- [x] Type Inference Algorithm / TypeAssigner
 - [X] Body Interceptors(Transformers) in jb phase
   - [X] ConditionalBranchFolder
   - [X] DeadAssignmentEliminator
@@ -46,7 +46,7 @@
   - [ ] LocalPacker
   - [ ] TrapTightener
   - [X] UnreachableCodeEliminator
-  - [X] DuplicateCatchAllTrapRemover (handled already in stmt graph)
+  - [X] DuplicateCatchAllTrapRemover (is now handled directly in the StmtGraph)
   - [X] CastAndReturnInliner
   - [X] NopEliminator
 - [ ] Body Interceptors not in jb phase
